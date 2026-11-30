@@ -168,12 +168,6 @@ Created a custom tooltip for the map containing:
 
 Users can hover over individual cities to view their sales performance through KPI cards without navigating away from the main dashboard.
 
-### Dashboard Preview
-
-![boAt Sales Analytics Dashboard](Dashboard/boat_sales_dashboard.png)
-
----
-
 ## 🛠️ Tools & Technologies
 
 | Tool | Purpose |
