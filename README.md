@@ -185,19 +185,31 @@ Users can hover over individual cities to view their sales performance through K
 
 ```text
 boAt-Sales-Analytics/
+Boat-Sales-Analysis/
+│
+├── Dataset/
+│   ├── customers.csv
+│   ├── products.csv
+│   ├── sales.csv
+│   ├── sales_channel.csv
+│   └── delivery_partner.csv
 │
 ├── SQL/
-│   ├── EDA.sql
-│   ├── Basic_SQL.sql
-│   ├── Group_By_Having.sql
-│   ├── Joins.sql
-│   ├── Case_Statements.sql
-│   ├── Subqueries.sql
-│   ├── CTEs.sql
-│   └── Window_Functions.sql
+│   ├── create_tables.sql
+│   ├── joins.sql
+│   ├── aggregations.sql
+│   ├── cte.sql
+│   └── window_functions.sql
 │
-├── Dashboard/
-│   └── boat_sales_dashboard.png
+├── SQL_Screenshots/
+│   ├── joins.png
+│   ├── aggregations.png
+│   ├── subqueries.png
+│   ├── cte.png
+│   └── window_functions.png
+│
+├── PowerBI/
+│   └── boat_dashboard.pdf
 │
 └── README.md
 ```
